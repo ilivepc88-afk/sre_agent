@@ -1,0 +1,23 @@
+# Build outputs
+bin/
+dist/
+
+# Local toolchains and caches
+.tools/
+.cache/
+
+# Runtime-local config
+configs/agent.json
+configs/server.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+

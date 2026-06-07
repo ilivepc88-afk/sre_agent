@@ -1,0 +1,44 @@
+{
+  "agent_id": "",
+  "server_url": "http://127.0.0.1:8080",
+  "token": "dev-token",
+  "metrics_listen": ":9108",
+  "report": {
+    "interval_seconds": 10,
+    "batch_size": 50,
+    "timeout_seconds": 5,
+    "register_path": "/api/v1/agents/register",
+    "heartbeat_path": "/api/v1/agents/heartbeat",
+    "metrics_path": "/api/v1/metrics/report",
+    "compression": "gzip",
+    "auth_header": "Authorization",
+    "auth_scheme": "Bearer",
+    "agent_id_header": "X-Agent-ID",
+    "max_retries": 1,
+    "retry_backoff_seconds": 2
+  },
+  "heartbeat": {
+    "interval_seconds": 15
+  },
+  "buffer": {
+    "capacity": 10000
+  },
+  "tls": {
+    "insecure_skip_verify": false,
+    "ca_file": "",
+    "cert_file": "",
+    "key_file": ""
+  },
+  "collectors": {
+    "linux": {
+      "enabled": true,
+      "interval_seconds": 10,
+      "process_sample_limit": 20
+    },
+    "java": {
+      "enabled": true,
+      "interval_seconds": 30,
+      "process_sample_limit": 200
+    }
+  }
+}

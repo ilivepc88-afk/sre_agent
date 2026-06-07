@@ -1,0 +1,17 @@
+[Unit]
+Description=AIOps Agent
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/aiops-agent
+ExecStart=/opt/aiops-agent/bin/aiops-agent -config /opt/aiops-agent/configs/agent.json
+Restart=always
+RestartSec=5
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target
+

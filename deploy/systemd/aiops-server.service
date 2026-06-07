@@ -1,0 +1,17 @@
+[Unit]
+Description=AIOps Ingestion Server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/aiops-agent
+ExecStart=/opt/aiops-agent/bin/aiops-server -config /opt/aiops-agent/configs/server.json
+Restart=always
+RestartSec=5
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target
+

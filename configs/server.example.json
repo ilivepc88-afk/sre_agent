@@ -1,0 +1,8 @@
+{
+  "listen": ":8080",
+  "auth_token": "dev-token",
+  "storage": {
+    "max_metrics": 100000
+  }
+}
+
